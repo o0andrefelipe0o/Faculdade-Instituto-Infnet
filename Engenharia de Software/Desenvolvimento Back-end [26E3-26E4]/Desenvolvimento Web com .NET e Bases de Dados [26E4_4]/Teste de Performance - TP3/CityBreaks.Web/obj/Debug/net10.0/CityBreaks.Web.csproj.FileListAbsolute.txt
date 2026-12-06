@@ -1,0 +1,431 @@
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.csproj.AssemblyReference.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.RazorAssemblyInfo.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.RazorAssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.staticwebassets.runtime.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.staticwebassets.endpoints.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.exe
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.deps.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.runtimeconfig.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.pdb
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Humanizer.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\scopedcss\bundle\CityBreaks.Web.styles.css
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\scopedcss\projectbundle\CityBreaks.Web.bundle.scp.css
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\uem0yluix9-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\9uofd01mp6-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\b3s6ofb72j-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\nvu10l9cgd-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\q50a3kp3k6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\tith0161i9-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\xyxm0f81v9-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\pfh8n27an2-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\j05z19z2ji-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\jxnl1amavc-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\glkusbpgqd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\rpfnh273lw-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\zo8wyi1o5j-{0}-356vix0kms-356vix0kms.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\eff30wdmxi-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\9gr5ua58z3-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\eh2ov1omy1-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\ld3qxrw7de-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\qg8y1f4vrk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\f1exov70tq-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\ca53zx6owy-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\qq4imwwc1r-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\6ejxeqvuxo-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\jq8e1d2idh-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\sduj4dz3d0-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\yf1xngqwjv-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\9n40hqupuu-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\3nok3iahgo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\ogb61dchp4-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\9n6aztqo6p-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\i8y0qn8jpw-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\dyu4vg11gl-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\2iod3hcz0v-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\vnfafkaung-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\un83l41u2o-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\ql35y7zhq1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\o2kqs74cpk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\e0b2zxjg3x-{0}-06098lyss8-06098lyss8.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\jchcbs2fee-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\e00btfdnol-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\cnj4ef1e9a-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\oa2bemd6gp-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\96pdzeocau-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\8ni5wjnydf-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\v98nxae6i3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\ed9bjzrvid-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\teqq9vczx6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\ifr75mbk72-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\0bw8qg4hdq-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\rb9451w5u0-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\rna06erx3u-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\2lthkvhb45-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\fno4pghbyf-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\aybsily7s2-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\icydjoi5h1-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\91as2zaxh7-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\xw91kjuxi6-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\jfhukvhvn6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\jz1kuzod21-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\b4gxfoseiq-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\8mxfjcega4-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\cj6f22slf0-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\e79n7y7fv8-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\10r8xep99q-{0}-u46cgg0ymd-u46cgg0ymd.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\compressed\nvfopp6nkh-{0}-u46cgg0ymd-u46cgg0ymd.gz
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBrea.4ABD1709.Up2Date
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\refint\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.pdb
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\ref\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\bin\Debug\net10.0\libman.json
+C:\Users\andre\OneDrive\Desktop\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\libman.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.staticwebassets.endpoints.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.staticwebassets.runtime.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.exe
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.deps.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.runtimeconfig.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\CityBreaks.Web.pdb
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Humanizer.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.csproj.AssemblyReference.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.AssemblyInfoInputs.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.AssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.csproj.CoreCompileInputs.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.RazorAssemblyInfo.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.RazorAssemblyInfo.cs
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.sourcelink.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\scopedcss\bundle\CityBreaks.Web.styles.css
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\scopedcss\projectbundle\CityBreaks.Web.bundle.scp.css
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\e79n7y7fv8-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\cj6f22slf0-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\8mxfjcega4-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\b4gxfoseiq-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\jz1kuzod21-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\jfhukvhvn6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\xw91kjuxi6-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\91as2zaxh7-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\icydjoi5h1-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\aybsily7s2-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\fno4pghbyf-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\2lthkvhb45-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\rna06erx3u-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\rb9451w5u0-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\0bw8qg4hdq-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\ifr75mbk72-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\teqq9vczx6-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\ed9bjzrvid-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\v98nxae6i3-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\8ni5wjnydf-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\96pdzeocau-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\oa2bemd6gp-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\cnj4ef1e9a-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\e00btfdnol-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\jchcbs2fee-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\e0b2zxjg3x-{0}-06098lyss8-06098lyss8.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\o2kqs74cpk-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\ql35y7zhq1-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\un83l41u2o-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\vnfafkaung-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\2iod3hcz0v-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\dyu4vg11gl-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\i8y0qn8jpw-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\9n6aztqo6p-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\ogb61dchp4-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\3nok3iahgo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\9n40hqupuu-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\yf1xngqwjv-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\sduj4dz3d0-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\jq8e1d2idh-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\6ejxeqvuxo-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\qq4imwwc1r-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\ca53zx6owy-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\f1exov70tq-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\qg8y1f4vrk-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\ld3qxrw7de-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\eh2ov1omy1-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\9gr5ua58z3-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\eff30wdmxi-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\zo8wyi1o5j-{0}-356vix0kms-356vix0kms.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\rpfnh273lw-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\glkusbpgqd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\jxnl1amavc-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\j05z19z2ji-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\pfh8n27an2-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\xyxm0f81v9-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\tith0161i9-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\q50a3kp3k6-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\nvu10l9cgd-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\b3s6ofb72j-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\9uofd01mp6-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\uem0yluix9-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\10r8xep99q-{0}-u46cgg0ymd-u46cgg0ymd.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\compressed\nvfopp6nkh-{0}-u46cgg0ymd-u46cgg0ymd.gz
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBrea.4ABD1709.Up2Date
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\refint\CityBreaks.Web.dll
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.pdb
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\CityBreaks.Web.genruntimeconfig.cache
+C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Teste de Performance - TP3\CityBreaks.Web\obj\Debug\net10.0\ref\CityBreaks.Web.dll

@@ -1,0 +1,86 @@
+﻿@page
+@using System.Globalization
+@model CityBreaks.Web.Pages.FilterPropertiesModel
+@{
+    ViewData["Title"] = "Filtrar propriedades";
+}
+<h1>Filtrar propriedades</h1>
+<form method="get" class="row g-3 mb-4">
+    <div class="col-md-3">
+        <label for="MinPrice" class="form-label">Preço mínimo (R$)</label>
+        <input type="number" step="0.01" min="0" class="form-control"
+               id="MinPrice" name="MinPrice"
+               value="@(Model.MinPrice?.ToString(CultureInfo.InvariantCulture))" />
+    </div>
+    <div class="col-md-3">
+        <label for="MaxPrice" class="form-label">Preço máximo (R$)</label>
+        <input type="number" step="0.01" min="0" class="form-control"
+               id="MaxPrice" name="MaxPrice"
+               value="@(Model.MaxPrice?.ToString(CultureInfo.InvariantCulture))" />
+    </div>
+    <div class="col-md-3">
+        <label asp-for="CityName" class="form-label">Cidade</label>
+        <input asp-for="CityName" class="form-control" />
+    </div>
+    <div class="col-md-3">
+        <label asp-for="PropertyName" class="form-label">Nome da propriedade</label>
+        <input asp-for="PropertyName" class="form-control" />
+    </div>
+    <div class="col-12">
+        <button type="submit" class="btn btn-primary">Filtrar</button>
+        <a asp-page="/FilterProperties" class="btn btn-secondary">Limpar filtros</a>
+    </div>
+</form>
+<h4>Filtros aplicados</h4>
+@if (!Model.HasFilters)
+{
+    <p>Nenhum filtro aplicado.</p>
+}
+else
+{
+    <ul>
+        @if (Model.MinPrice.HasValue)
+        {
+            <li>Preço mínimo: R$ @Model.MinPrice.Value.ToString("N2")</li>
+        }
+        @if (Model.MaxPrice.HasValue)
+        {
+            <li>Preço máximo: R$ @Model.MaxPrice.Value.ToString("N2")</li>
+        }
+        @if (!string.IsNullOrWhiteSpace(Model.CityName))
+        {
+            <li>Cidade: @Model.CityName</li>
+        }
+        @if (!string.IsNullOrWhiteSpace(Model.PropertyName))
+        {
+            <li>Nome da propriedade: @Model.PropertyName</li>
+        }
+    </ul>
+}
+<h4>Resultados (@Model.Properties.Count)</h4>
+@if (Model.Properties.Count == 0)
+{
+    <p>Nenhuma propriedade encontrada.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Propriedade</th>
+                <th>Cidade</th>
+                <th>Preço por noite</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var property in Model.Properties)
+            {
+                <tr>
+                    <td>@property.Name</td>
+                    <td>@property.City.Name</td>
+                    <td>R$ @property.PricePerNight.ToString("N2")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

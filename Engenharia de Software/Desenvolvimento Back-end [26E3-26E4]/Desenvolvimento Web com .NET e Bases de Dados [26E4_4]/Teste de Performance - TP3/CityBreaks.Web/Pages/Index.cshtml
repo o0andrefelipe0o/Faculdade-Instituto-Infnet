@@ -1,0 +1,48 @@
+﻿@page
+@model CityBreaks.Web.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Cidades cadastradas</h1>
+</div>
+
+@if (Model.Cities.Count == 0)
+{
+    <p>Nenhuma cidade cadastrada.</p>
+}
+else
+{
+    @foreach (var city in Model.Cities)
+    {
+        <div class="mb-4">
+            <h2>
+                <a asp-page="/CityDetails" asp-route-name="@city.Name">@city.Name</a>
+            </h2>
+
+            <p>
+                <strong>País:</strong> @city.Country.CountryName
+            </p>
+
+            <h4>Propriedades turísticas</h4>
+
+            @if (city.Properties.Count == 0)
+            {
+                <p>Nenhuma propriedade cadastrada.</p>
+            }
+            else
+            {
+                <ul>
+                    @foreach (var property in city.Properties)
+                    {
+                        <li>
+                            @property.Name -
+                            R$ @property.PricePerNight.ToString("N2") por noite
+                        </li>
+                    }
+                </ul>
+            }
+        </div>
+    }
+}

@@ -1,0 +1,34 @@
+﻿@page
+@model CityBreaks.Web.Pages.CreatePropertyModel
+@{
+    ViewData["Title"] = "Nova propriedade";
+}
+<h1>Nova propriedade</h1>
+<form method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <label asp-for="Property.CityId" class="form-label">
+            Cidade
+        </label>
+        <select asp-for="Property.CityId" asp-items="Model.Cities"
+                class="form-select">
+            <option value="">Selecione uma cidade</option>
+        </select>
+        <span asp-validation-for="Property.CityId" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Property.Name" class="form-label">
+            Nome da propriedade
+        </label>
+        <input asp-for="Property.Name" class="form-control" />
+        <span asp-validation-for="Property.Name" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Property.PricePerNight" class="form-label">
+            Preço por noite (R$)
+        </label>
+        <input asp-for="Property.PricePerNight" class="form-control" />
+        <span asp-validation-for="Property.PricePerNight" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Salvar</button>
+</form>

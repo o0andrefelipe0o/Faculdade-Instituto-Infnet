@@ -1,0 +1,47 @@
+﻿@page "{name}"
+@model CityBreaks.Web.Pages.CityDetailsModel
+@{
+    ViewData["Title"] = Model.City.Name;
+}
+<div class="text-center">
+    <h1 class="display-4">@Model.City.Name</h1>
+    <p class="lead">
+        @Model.City.Country.CountryName (@Model.City.Country.CountryCode)
+    </p>
+</div>
+<h4>Propriedades turísticas</h4>
+@if (Model.City.Properties.Count == 0)
+{
+    <p>Nenhuma propriedade cadastrada para esta cidade.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Propriedade</th>
+                <th>Preço por noite</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var property in Model.City.Properties)
+            {
+                <tr>
+                    <td>@property.Name</td>
+                    <td>R$ @property.PricePerNight.ToString("N2")</td>
+                    <td>
+                        <a asp-page="/EditProperty" asp-route-id="@property.Id">Editar</a>
+                        <form method="post" class="d-inline"
+                              asp-page-handler="Delete"
+                              asp-route-name="@Model.City.Name"
+                              asp-route-id="@property.Id">
+                            <button type="submit">Excluir</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+<a asp-page="/Index" class="btn btn-secondary">Voltar</a>
