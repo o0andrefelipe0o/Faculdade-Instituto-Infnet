@@ -30,6 +30,17 @@ public class Aluno {
         }
     }
 
+    public void excluir(int idAluno) {
+        String aluno = descreverAluno(idAluno);
+
+        try {
+            alunoService.excluir(idAluno);
+            System.out.println("Aluno " + aluno + " excluído (exclusão lógica) com sucesso.");
+        } catch (RuntimeException e) {
+            System.out.println("Erro ao excluir aluno " + aluno + ": " + e.getMessage());
+        }
+    }
+
     public void exibirTurmasDoAluno(int idAluno) {
         String aluno = descreverAluno(idAluno);
 

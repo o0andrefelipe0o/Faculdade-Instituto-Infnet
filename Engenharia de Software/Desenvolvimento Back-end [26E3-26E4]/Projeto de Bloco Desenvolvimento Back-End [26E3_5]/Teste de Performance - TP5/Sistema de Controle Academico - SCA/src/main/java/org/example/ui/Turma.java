@@ -1,6 +1,9 @@
 package org.example.ui;
 
 import org.example.models.Aluno;
+import org.example.service.DisciplinaNaoAlocadaException;
+import org.example.service.ProfessorNaoAlocadoException;
+import org.example.service.QuantidadeMinimaAlunosException;
 
 import java.util.List;
 
@@ -40,10 +43,32 @@ public class Turma {
         }
     }
 
+    public void alocarProfessor(int idTurma, int idProfessor) {
+        try {
+            turmaService.alocarProfessor(idTurma, idProfessor);
+            System.out.println("Professor " + descreverProfessorDaTurma(idTurma, idProfessor)
+                    + " alocado na turma " + descreverTurma(idTurma) + " com sucesso.");
+        } catch (RuntimeException e) {
+            System.out.println("Erro ao alocar professor: " + e.getMessage());
+        }
+    }
+
+    public void alocarDisciplina(int idTurma, int idDisciplina) {
+        try {
+            turmaService.alocarDisciplina(idTurma, idDisciplina);
+            System.out.println("Disciplina " + descreverDisciplinaDaTurma(idTurma, idDisciplina)
+                    + " alocada na turma " + descreverTurma(idTurma) + " com sucesso.");
+        } catch (RuntimeException e) {
+            System.out.println("Erro ao alocar disciplina: " + e.getMessage());
+        }
+    }
+
     public void abrir(int idTurma) {
         try {
             turmaService.abrir(idTurma);
             System.out.println("Turma " + descreverTurma(idTurma) + " aberta com sucesso.");
+        } catch (QuantidadeMinimaAlunosException | ProfessorNaoAlocadoException | DisciplinaNaoAlocadaException e) {
+            System.out.println("Turma não aberta (" + e.getClass().getSimpleName() + "): " + e.getMessage());
         } catch (RuntimeException e) {
             System.out.println("Erro ao abrir turma: " + e.getMessage());
         }
@@ -92,5 +117,25 @@ public class Turma {
                 .findFirst()
                 .map(a -> a.getNome() + " (ID " + a.getIdAluno() + ")")
                 .orElse("ID " + idAluno);
+    }
+
+    // Retorna "Nome (ID n)" do professor alocado na turma; se não houver, retorna apenas "ID n".
+    private String descreverProfessorDaTurma(int idTurma, int idProfessor) {
+        return turmaService.listarTodas()
+                .stream()
+                .filter(t -> t.getIdTurma() == idTurma && t.getProfessor() != null)
+                .findFirst()
+                .map(t -> t.getProfessor().getNome() + " (ID " + t.getProfessor().getIdProfessor() + ")")
+                .orElse("ID " + idProfessor);
+    }
+
+    // Retorna "Nome (ID n)" da disciplina alocada na turma; se não houver, retorna apenas "ID n".
+    private String descreverDisciplinaDaTurma(int idTurma, int idDisciplina) {
+        return turmaService.listarTodas()
+                .stream()
+                .filter(t -> t.getIdTurma() == idTurma && t.getDisciplina() != null)
+                .findFirst()
+                .map(t -> t.getDisciplina().getNome() + " (ID " + t.getDisciplina().getIdDisciplina() + ")")
+                .orElse("ID " + idDisciplina);
     }
 }

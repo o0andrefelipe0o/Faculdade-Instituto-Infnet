@@ -10,6 +10,8 @@ public class Turma {
     private String nome;
     private final List<Aluno> alunos;
     private boolean aberta;
+    private Professor professor;
+    private Disciplina disciplina;
 
     public Turma(int idTurma, String nome) {
         this.idTurma = idTurma;
@@ -38,6 +40,14 @@ public class Turma {
         return aberta;
     }
 
+    public Professor getProfessor() {
+        return professor;
+    }
+
+    public Disciplina getDisciplina() {
+        return disciplina;
+    }
+
     public void matricular(Aluno aluno) {
         alunos.add(aluno);
     }
@@ -46,11 +56,31 @@ public class Turma {
         aberta = true;
     }
 
+    public void alocarProfessor(Professor professor) {
+        this.professor = professor;
+    }
+
+    public void alocarDisciplina(Disciplina disciplina) {
+        this.disciplina = disciplina;
+    }
+
     @Override
     public String toString() {
+        String professorTexto = professor == null
+                ? "não alocado"
+                : professor.getNome() + " (ID " + professor.getIdProfessor() + ")"
+                + (professor.isExcluido() ? " [EXCLUÍDO]" : "");
+
+        String disciplinaTexto = disciplina == null
+                ? "não alocada"
+                : disciplina.getNome() + " (ID " + disciplina.getIdDisciplina() + ")"
+                + (disciplina.isExcluido() ? " [EXCLUÍDA]" : "");
+
         return "Turma{" +
                 "idTurma=" + idTurma +
                 ", nome='" + nome + '\'' +
+                ", professor=" + professorTexto +
+                ", disciplina=" + disciplinaTexto +
                 ", quantidadeAlunos=" + alunos.size() +
                 ", aberta=" + aberta +
                 '}';
