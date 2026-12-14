@@ -1,0 +1,53 @@
+﻿@page
+@model AgenciaTurismo.Pages.CreatePaisDestinoModel
+@{
+    ViewData["Title"] = "Novo país de destino";
+}
+
+<h1>Novo país de destino</h1>
+
+<div class="row">
+    <div class="col-md-5">
+        <form method="post">
+            <div class="mb-3">
+                <label asp-for="Input.Nome" class="form-label"></label>
+                <input asp-for="Input.Nome" class="form-control" />
+                <span asp-validation-for="Input.Nome" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Input.CodigoIso" class="form-label"></label>
+                <input asp-for="Input.CodigoIso" class="form-control" maxlength="2" />
+                <span asp-validation-for="Input.CodigoIso" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Cadastrar país</button>
+            <a asp-page="/CreateCidadeDestino" class="btn btn-outline-secondary">Cadastrar cidade</a>
+        </form>
+
+        @if (Model.PaisCadastrado != null)
+        {
+            <div class="alert alert-success mt-3">
+                País cadastrado: <strong>@Model.PaisCadastrado.Nome</strong><br />
+                Código: <strong>@Model.PaisCadastrado.CodigoIso</strong>
+            </div>
+        }
+    </div>
+
+    <div class="col-md-7">
+        <h4>Países cadastrados</h4>
+        <ul class="list-group">
+            @foreach (var pais in Model.Paises)
+            {
+                <li class="list-group-item d-flex justify-content-between">
+                    <span>@pais.Nome</span>
+                    <span class="badge bg-primary">@pais.CodigoIso</span>
+                </li>
+            }
+        </ul>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

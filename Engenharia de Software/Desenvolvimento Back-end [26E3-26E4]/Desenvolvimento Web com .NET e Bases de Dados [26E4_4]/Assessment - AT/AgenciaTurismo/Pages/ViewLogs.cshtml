@@ -1,0 +1,63 @@
+﻿@page
+@model AgenciaTurismo.Pages.ViewLogsModel
+@{
+    ViewData["Title"] = "Logs do sistema";
+}
+
+<h1>Logs do sistema</h1>
+<p>
+    As operações (reservas, cadastros, login etc.) são registradas pelo delegate multicast
+    <code>Action&lt;string&gt;</code> em três destinos: <strong>LogToConsole</strong>,
+    <strong>LogToFile</strong> e <strong>LogToMemory</strong>.
+</p>
+
+@if (TempData["Mensagem"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensagem"]</div>
+}
+
+<form method="post" class="row g-2 mb-4">
+    <div class="col-md-8">
+        <input asp-for="Input.Mensagem" class="form-control" placeholder="Digite uma mensagem para registrar" />
+        <span asp-validation-for="Input.Mensagem" class="text-danger"></span>
+    </div>
+    <div class="col-md-4">
+        <button type="submit" class="btn btn-primary">Registrar log</button>
+    </div>
+</form>
+
+<div class="row">
+    <div class="col-md-6">
+        <h4>LogToMemory (@Model.LogsEmMemoria.Count)</h4>
+        @if (Model.LogsEmMemoria.Count == 0)
+        {
+            <p>Nenhum log em memória desde que a aplicação foi iniciada.</p>
+        }
+        else
+        {
+            <ul class="list-group">
+                @foreach (var log in Model.LogsEmMemoria)
+                {
+                    <li class="list-group-item small">@log</li>
+                }
+            </ul>
+        }
+    </div>
+
+    <div class="col-md-6">
+        <h4>LogToFile (últimas linhas)</h4>
+        <p class="small text-muted">Arquivo: @Model.CaminhoArquivo (na pasta do projeto)</p>
+        @if (Model.LinhasDoArquivo.Count == 0)
+        {
+            <p>O arquivo de log ainda não foi criado.</p>
+        }
+        else
+        {
+            <pre class="border rounded p-3 small" style="white-space: pre-wrap;">@string.Join(Environment.NewLine, Model.LinhasDoArquivo)</pre>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

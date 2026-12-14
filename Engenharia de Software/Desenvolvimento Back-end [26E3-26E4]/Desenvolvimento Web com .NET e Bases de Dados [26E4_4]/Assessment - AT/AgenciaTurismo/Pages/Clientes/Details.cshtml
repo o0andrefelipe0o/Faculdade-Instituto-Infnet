@@ -1,0 +1,90 @@
+﻿@page
+@model AgenciaTurismo.Pages.Clientes.DetailsModel
+
+@{
+    ViewData["Title"] = "Detalhes do cliente";
+}
+
+<h1>Detalhes do cliente</h1>
+
+<div>
+    <h4>
+        @Model.Cliente.Nome
+        @if (Model.Cliente.DeletedAt != null)
+        {
+            <span class="badge bg-secondary">excluído</span>
+        }
+    </h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Cliente.Nome)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Cliente.Nome)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Cliente.Email)
+        </dt>
+        <dd class="col-sm-10">
+            <a href="mailto:@Model.Cliente.Email">@Model.Cliente.Email</a>
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Cliente.DataCadastro)
+        </dt>
+        <dd class="col-sm-10">
+            @Model.Cliente.DataCadastro.ToString("dd/MM/yyyy")
+        </dd>
+        @if (Model.Cliente.DeletedAt != null)
+        {
+            <dt class="col-sm-2">
+                @Html.DisplayNameFor(model => model.Cliente.DeletedAt)
+            </dt>
+            <dd class="col-sm-10">
+                @Model.Cliente.DeletedAt.Value.ToLocalTime().ToString("dd/MM/yyyy HH:mm")
+            </dd>
+        }
+    </dl>
+</div>
+
+<h4>Reservas (@Model.Cliente.Reservas.Count)</h4>
+@if (Model.Cliente.Reservas.Count == 0)
+{
+    <p>Este cliente ainda não possui reservas.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Nº</th>
+                <th>Pacote</th>
+                <th>Destinos</th>
+                <th>Data da reserva</th>
+                <th>Início da viagem</th>
+                <th>Valor total</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var reserva in Model.Cliente.Reservas.OrderByDescending(r => r.DataReserva))
+            {
+                <tr>
+                    <td><a asp-page="/ReservaDetails" asp-route-id="@reserva.Id">@reserva.Id</a></td>
+                    <td>@reserva.PacoteTuristico.Titulo</td>
+                    <td>@string.Join(", ", reserva.PacoteTuristico.Destinos.Select(d => d.Nome))</td>
+                    <td>@reserva.DataReserva.ToString("dd/MM/yyyy")</td>
+                    <td>@reserva.PacoteTuristico.DataInicio.ToString("dd/MM/yyyy")</td>
+                    <td>@Model.CalcularValorTotal(reserva.PacoteTuristico.QuantidadeDias, reserva.PacoteTuristico.Preco).ToString("C")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<div>
+    @if (Model.Cliente.DeletedAt == null)
+    {
+        <a asp-page="./Edit" asp-route-id="@Model.Cliente?.Id">Editar</a> <span>|</span>
+    }
+    <a asp-page="./Index">Voltar para a lista</a>
+</div>

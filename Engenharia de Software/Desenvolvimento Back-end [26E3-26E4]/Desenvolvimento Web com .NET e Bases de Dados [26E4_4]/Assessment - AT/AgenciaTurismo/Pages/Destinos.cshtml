@@ -1,0 +1,56 @@
+﻿@page
+@model AgenciaTurismo.Pages.DestinosModel
+@{
+    ViewData["Title"] = "Destinos";
+}
+
+<h1>Destinos</h1>
+
+@if (TempData["Mensagem"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensagem"]</div>
+}
+
+<p>
+    <a asp-page="/CreatePaisDestino" class="btn btn-primary">Novo país</a>
+    <a asp-page="/CreateCidadeDestino" class="btn btn-outline-primary">Nova cidade</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>País</th>
+            <th>Cidade</th>
+            <th>Pacotes que incluem a cidade</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var pais in Model.Paises)
+        {
+            @if (pais.Cidades.Count == 0)
+            {
+                <tr>
+                    <td>@pais.Nome (@pais.CodigoIso)</td>
+                    <td colspan="2" class="text-muted">Nenhuma cidade cadastrada</td>
+                </tr>
+            }
+            @foreach (var cidade in pais.Cidades.OrderBy(c => c.Nome))
+            {
+                <tr>
+                    <td>@pais.Nome (@pais.CodigoIso)</td>
+                    <td>@cidade.Nome</td>
+                    <td>
+                        @if (cidade.Pacotes.Count == 0)
+                        {
+                            <span class="text-muted">Nenhum</span>
+                        }
+                        else
+                        {
+                            @string.Join(", ", cidade.Pacotes.Select(p => p.Titulo))
+                        }
+                    </td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>

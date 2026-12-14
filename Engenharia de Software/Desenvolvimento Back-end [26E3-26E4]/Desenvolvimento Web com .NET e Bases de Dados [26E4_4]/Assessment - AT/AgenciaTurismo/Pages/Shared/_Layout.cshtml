@@ -23,9 +23,60 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-page="/Index">Home</a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-page="/Privacy">Privacy</a>
+						<li class="nav-item dropdown">
+                            <a class="nav-link text-dark dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pacotes</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Index">Catálogo de pacotes</a></li>
+                                <li><a class="dropdown-item" asp-page="/CreatePacoteTuristico">Novo pacote</a></li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li><a class="dropdown-item" asp-page="/CalcularDesconto">Calcular desconto</a></li>
+                                <li><a class="dropdown-item" asp-page="/SimularReserva">Simular valor da reserva</a></li>
+                            </ul>
                         </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-dark dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Reservas</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Reservas">Reservas</a></li>
+                                <li><a class="dropdown-item" asp-page="/CreateReserva">Nova reserva</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/Clientes/Index">Clientes</a>
+                        </li>
+						<li class="nav-item dropdown">
+                            <a class="nav-link text-dark dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Destinos</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" asp-page="/Destinos">Destinos</a></li>
+                                <li><a class="dropdown-item" asp-page="/CreatePaisDestino">Novo país</a></li>
+                                <li><a class="dropdown-item" asp-page="/CreateCidadeDestino">Nova cidade</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/ViewNotes">Notas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-page="/ViewLogs">Logs</a>
+                        </li>
+                    </ul>
+					@* Exercício 12 - Mostra o usuário autenticado e o botão de sair, ou o link de login. *@
+                    <ul class="navbar-nav">
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <li class="nav-item">
+                                <span class="nav-link text-dark">Olá, <strong>@User.Identity.Name</strong></span>
+                            </li>
+                            <li class="nav-item">
+                                <form method="post" asp-page="/Account/Logout" class="d-inline">
+                                    <button type="submit" class="btn btn-link nav-link text-dark">Sair</button>
+                                </form>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" asp-page="/Account/Login">Entrar</a>
+                            </li>
+                        }
                     </ul>
                 </div>
             </div>

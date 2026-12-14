@@ -1,52 +1,132 @@
 is_global = true
 build_property.TargetFramework = net10.0
-build_property.TargetFrameworkIdentifier = .NETCoreApp
-build_property.TargetFrameworkVersion = v10.0
+build_property.TargetFramework = net10.0
+build_property.TargetPlatformMinVersion = 
 build_property.TargetPlatformMinVersion = 
 build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
 build_property.ProjectTypeGuids = 
 build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
-build_property.EntryPointFilePath = 
+build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v10.0
+build_property.EntryPointFilePath = 
 build_property.RootNamespace = AgenciaTurismo
 build_property.RootNamespace = AgenciaTurismo
-build_property.ProjectDir = C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Assessment - AT\AgenciaTurismo\
+build_property.ProjectDir = C:\Users\andre\OneDrive\Desktop\Projeto final\AgenciaTurismo\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 10.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\andre\OneDrive\Desktop\Faculdade-Instituto-Infnet\Engenharia de Software\Desenvolvimento Back-end [26E3-26E4]\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\Assessment - AT\AgenciaTurismo
+build_property.MSBuildProjectDirectory = C:\Users\andre\OneDrive\Desktop\Projeto final\AgenciaTurismo
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/Error.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/CalcularDesconto.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2FsY3VsYXJEZXNjb250by5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Clientes/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Clientes/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Clientes/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Clientes/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Clientes/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xpZW50ZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/CreateCidadeDestino.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlQ2lkYWRlRGVzdGluby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/CreatePacoteTuristico.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlUGFjb3RlVHVyaXN0aWNvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/CreatePaisDestino.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlUGFpc0Rlc3Rpbm8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/CreateReserva.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ3JlYXRlUmVzZXJ2YS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Destinos.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVzdGlub3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/Index.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/Privacy.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/ReservaDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZXJ2YURldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Reservas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVzZXJ2YXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/_ViewImports.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/SimularReserva.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2ltdWxhclJlc2VydmEuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/ViewLogs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmlld0xvZ3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/ViewNotes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmlld05vdGVzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/_ViewStart.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/andre/OneDrive/Desktop/Faculdade-Instituto-Infnet/Engenharia de Software/Desenvolvimento Back-end \[26E3-26E4\]/Desenvolvimento Web com .NET e Bases de Dados \[26E4_4\]/Assessment - AT/AgenciaTurismo/Pages/Shared/_Layout.cshtml]
+[C:/Users/andre/OneDrive/Desktop/Projeto final/AgenciaTurismo/Pages/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-txrpunv336

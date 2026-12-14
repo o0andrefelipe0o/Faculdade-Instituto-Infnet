@@ -1,0 +1,62 @@
+﻿@page
+@model AgenciaTurismo.Pages.ViewNotesModel
+@{
+    ViewData["Title"] = "Notas";
+}
+
+<h1>Notas da agência</h1>
+
+@if (TempData["Mensagem"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensagem"]</div>
+}
+
+<div class="row g-4">
+    <div class="col-md-5">
+        <h4>Nova nota</h4>
+        <form method="post">
+            <div class="mb-3">
+                <label asp-for="Input.Conteudo" class="form-label"></label>
+                <textarea asp-for="Input.Conteudo" class="form-control" rows="8"></textarea>
+                <span asp-validation-for="Input.Conteudo" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Salvar nota</button>
+        </form>
+    </div>
+
+    <div class="col-md-7">
+        <h4>Arquivos em wwwroot/files</h4>
+
+        @if (Model.Arquivos.Count == 0)
+        {
+            <p>Nenhuma nota encontrada.</p>
+        }
+        else
+        {
+            <ul class="list-group mb-3">
+                @foreach (var arquivo in Model.Arquivos)
+                {
+                    <li class="list-group-item d-flex justify-content-between align-items-center @(arquivo.Nome == Model.ArquivoSelecionado ? "active" : "")">
+                        <a asp-page-handler="View" asp-route-fileName="@arquivo.Nome"
+                           class="@(arquivo.Nome == Model.ArquivoSelecionado ? "text-white" : "")">@arquivo.Nome</a>
+                        <small>@arquivo.DataModificacao.ToString("dd/MM/yyyy HH:mm") &middot; @arquivo.TamanhoEmBytes bytes</small>
+                    </li>
+                }
+            </ul>
+        }
+
+        @if (Model.ConteudoArquivo != null)
+        {
+            <h5>@Model.ArquivoSelecionado</h5>
+            @* Exibição segura, o Razor codifica o texto em HTML, nunca é usado Html.Raw. *@
+            <pre class="border rounded p-3 bg-light" style="white-space: pre-wrap;">@Model.ConteudoArquivo</pre>
+
+            <a asp-page="/ViewNotes" class="btn btn-outline-primary">Fechar</a>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

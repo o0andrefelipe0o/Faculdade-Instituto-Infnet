@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\andre\\OneDrive\\Desktop\\Faculdade-Instituto-Infnet\\Engenharia de Software\\Desenvolvimento Back-end [26E3-26E4]\\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\\Assessment - AT\\AgenciaTurismo\\AgenciaTurismo.csproj": {}
+    "C:\\Users\\andre\\OneDrive\\Desktop\\Projeto final\\AgenciaTurismo\\AgenciaTurismo.csproj": {}
   },
   "projects": {
-    "C:\\Users\\andre\\OneDrive\\Desktop\\Faculdade-Instituto-Infnet\\Engenharia de Software\\Desenvolvimento Back-end [26E3-26E4]\\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\\Assessment - AT\\AgenciaTurismo\\AgenciaTurismo.csproj": {
+    "C:\\Users\\andre\\OneDrive\\Desktop\\Projeto final\\AgenciaTurismo\\AgenciaTurismo.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\andre\\OneDrive\\Desktop\\Faculdade-Instituto-Infnet\\Engenharia de Software\\Desenvolvimento Back-end [26E3-26E4]\\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\\Assessment - AT\\AgenciaTurismo\\AgenciaTurismo.csproj",
+        "projectUniqueName": "C:\\Users\\andre\\OneDrive\\Desktop\\Projeto final\\AgenciaTurismo\\AgenciaTurismo.csproj",
         "projectName": "AgenciaTurismo",
-        "projectPath": "C:\\Users\\andre\\OneDrive\\Desktop\\Faculdade-Instituto-Infnet\\Engenharia de Software\\Desenvolvimento Back-end [26E3-26E4]\\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\\Assessment - AT\\AgenciaTurismo\\AgenciaTurismo.csproj",
+        "projectPath": "C:\\Users\\andre\\OneDrive\\Desktop\\Projeto final\\AgenciaTurismo\\AgenciaTurismo.csproj",
         "packagesPath": "C:\\Users\\andre\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\andre\\OneDrive\\Desktop\\Faculdade-Instituto-Infnet\\Engenharia de Software\\Desenvolvimento Back-end [26E3-26E4]\\Desenvolvimento Web com .NET e Bases de Dados [26E4_4]\\Assessment - AT\\AgenciaTurismo\\obj\\",
+        "outputPath": "C:\\Users\\andre\\OneDrive\\Desktop\\Projeto final\\AgenciaTurismo\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -45,12 +45,30 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[10.0.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.*, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -70,7 +88,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

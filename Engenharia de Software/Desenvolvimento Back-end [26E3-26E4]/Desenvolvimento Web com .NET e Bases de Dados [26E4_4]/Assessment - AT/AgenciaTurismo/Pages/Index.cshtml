@@ -4,7 +4,69 @@
     ViewData["Title"] = "Home page";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="text-center mb-4">
+    <h1 class="display-5">Pacotes turísticos</h1>
+    <p class="lead">Confira os pacotes da agência, seus destinos e a disponibilidade de vagas.</p>
 </div>
+
+@if (TempData["Mensagem"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensagem"]</div>
+}
+
+@if (Model.Pacotes.Count == 0)
+{
+    <p>Nenhum pacote cadastrado.</p>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+        @foreach (var pacote in Model.Pacotes)
+        {
+            <div class="col">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start">
+                            <h4 class="card-title">@pacote.Titulo</h4>
+                            @if (!pacote.DataFutura)
+                            {
+                                <span class="badge bg-secondary">Encerrado</span>
+                            }
+                            else if (pacote.VagasDisponiveis == 0)
+                            {
+                                <span class="badge bg-danger">Esgotado</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-success">Disponível</span>
+                            }
+                        </div>
+
+                        <p class="mb-2">
+                            <strong>Destinos:</strong>
+                            @string.Join(", ", pacote.Destinos.Select(d => $"{d.Nome} ({d.PaisDestino.CodigoIso})"))
+                        </p>
+                        <p class="mb-2">
+                            <strong>Início:</strong> @pacote.DataInicio.ToString("dd/MM/yyyy") &middot;
+                            <strong>Duração:</strong> @pacote.QuantidadeDias dias
+                        </p>
+                        <p class="mb-2">
+                            <strong>Diária:</strong> @pacote.Preco.ToString("C") &middot;
+                            <strong>Total do pacote:</strong> @Model.CalcularValorTotal(pacote.QuantidadeDias, pacote.Preco).ToString("C")
+                        </p>
+                        <p class="mb-0">
+                            <strong>Vagas:</strong> @pacote.VagasDisponiveis de @pacote.CapacidadeMaxima disponíveis
+                        </p>
+                    </div>
+                    <div class="card-footer bg-white">
+                        @if (pacote.DisponivelParaReserva)
+                        {
+                            <a asp-page="/CreateReserva" asp-route-pacoteId="@pacote.Id" class="btn btn-primary btn-sm">Reservar</a>
+                        }
+                        <a asp-page="/SimularReserva" asp-route-pacoteId="@pacote.Id" class="btn btn-outline-secondary btn-sm">Simular valor</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

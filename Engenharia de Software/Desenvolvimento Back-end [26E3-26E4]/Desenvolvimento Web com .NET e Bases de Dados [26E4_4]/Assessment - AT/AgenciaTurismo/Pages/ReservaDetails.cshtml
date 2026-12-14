@@ -1,0 +1,76 @@
+﻿@page "{id:int}"
+@model AgenciaTurismo.Pages.ReservaDetailsModel
+@{
+    ViewData["Title"] = $"Reserva nº {Model.Reserva.Id}";
+    var pacote = Model.Reserva.PacoteTuristico;
+}
+
+@if (TempData["Mensagem"] != null)
+{
+    <div class="alert alert-success">@TempData["Mensagem"]</div>
+}
+
+@if (TempData["Alerta"] != null)
+{
+    <div class="alert alert-warning">@TempData["Alerta"]</div>
+}
+
+<h1>Reserva nº @Model.Reserva.Id</h1>
+<p class="lead">Registrada em @Model.Reserva.DataReserva.ToString("dd/MM/yyyy")</p>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <h4>Cliente</h4>
+        <dl class="row">
+            <dt class="col-sm-5">Nome</dt>
+            <dd class="col-sm-7">
+                <a asp-page="/Clientes/Details" asp-route-id="@Model.Reserva.ClienteId">@Model.Reserva.Cliente.Nome</a>
+                @if (Model.Reserva.Cliente.DeletedAt != null)
+                {
+                    <span class="badge bg-secondary">excluído</span>
+                }
+            </dd>
+            <dt class="col-sm-5">E-mail</dt>
+            <dd class="col-sm-7">@Model.Reserva.Cliente.Email</dd>
+            <dt class="col-sm-5">Contato de emergência</dt>
+            <dd class="col-sm-7">@Model.Reserva.ContatoEmergencia</dd>
+        </dl>
+    </div>
+
+    <div class="col-md-6">
+        <h4>Pacote turístico</h4>
+        <dl class="row">
+            <dt class="col-sm-5">Pacote</dt>
+            <dd class="col-sm-7">@pacote.Titulo</dd>
+            <dt class="col-sm-5">Período</dt>
+            <dd class="col-sm-7">@pacote.DataInicio.ToString("dd/MM/yyyy") a @pacote.DataTermino.ToString("dd/MM/yyyy") (@pacote.QuantidadeDias dias)</dd>
+            <dt class="col-sm-5">Diária</dt>
+            <dd class="col-sm-7">@pacote.Preco.ToString("C") <span class="text-muted">(com 10% de desconto: @Model.DiariaComDesconto.ToString("C"))</span></dd>
+            <dt class="col-sm-5">Valor total</dt>
+            <dd class="col-sm-7"><strong>@Model.ValorTotal.ToString("C")</strong></dd>
+            <dt class="col-sm-5">Ocupação</dt>
+            <dd class="col-sm-7">@pacote.Reservas.Count de @pacote.CapacidadeMaxima vagas (@pacote.VagasDisponiveis disponível(is))</dd>
+        </dl>
+    </div>
+</div>
+
+<h4>Destinos incluídos</h4>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Cidade</th>
+            <th>País</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var destino in pacote.Destinos.OrderBy(d => d.Nome))
+        {
+            <tr>
+                <td>@destino.Nome</td>
+                <td>@destino.PaisDestino.Nome (@destino.PaisDestino.CodigoIso)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-page="/Reservas" class="btn btn-secondary">Voltar</a>

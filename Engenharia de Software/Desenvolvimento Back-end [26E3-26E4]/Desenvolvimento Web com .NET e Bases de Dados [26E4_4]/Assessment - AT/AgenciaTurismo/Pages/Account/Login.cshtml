@@ -1,0 +1,46 @@
+﻿@page
+@model AgenciaTurismo.Pages.Account.LoginModel
+@{
+    ViewData["Title"] = "Entrar";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-5">
+        <h1>Entrar</h1>
+
+        @if (!string.IsNullOrEmpty(Model.ReturnUrl))
+        {
+            <div class="alert alert-info">Faça login para acessar esta página.</div>
+        }
+
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="ReturnUrl" />
+
+            <div class="mb-3">
+                <label asp-for="Input.Usuario" class="form-label"></label>
+                <input asp-for="Input.Usuario" class="form-control" autocomplete="username" />
+                <span asp-validation-for="Input.Usuario" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Input.Senha" class="form-label"></label>
+                <input asp-for="Input.Senha" class="form-control" autocomplete="current-password" />
+                <span asp-validation-for="Input.Senha" class="text-danger"></span>
+            </div>
+
+            <div class="form-check mb-3">
+                <input asp-for="Input.LembrarMe" class="form-check-input" />
+                <label asp-for="Input.LembrarMe" class="form-check-label"></label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Entrar</button>
+        </form>
+
+        <p class="text-muted small mt-3">Credenciais de teste definidas no código: <strong>admin</strong> / <strong>agencia123</strong></p>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

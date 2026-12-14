@@ -1,0 +1,45 @@
+﻿@page
+@model AgenciaTurismo.Pages.CreateReservaModel
+@{
+    ViewData["Title"] = "Nova reserva";
+}
+
+<h1>Nova reserva</h1>
+<p>Apenas pacotes com data futura e vagas disponíveis podem ser reservados. Um cliente não pode reservar o mesmo pacote mais de uma vez na mesma data.</p>
+
+<div class="row">
+    <div class="col-md-7">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label asp-for="Input.ClienteId" class="form-label"></label>
+                <select asp-for="Input.ClienteId" asp-items="Model.Clientes" class="form-select">
+                    <option value="">Selecione um cliente</option>
+                </select>
+                <span asp-validation-for="Input.ClienteId" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Input.PacoteTuristicoId" class="form-label"></label>
+                <select asp-for="Input.PacoteTuristicoId" asp-items="Model.Pacotes" class="form-select">
+                    <option value="">Selecione um pacote</option>
+                </select>
+                <span asp-validation-for="Input.PacoteTuristicoId" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Input.ContatoEmergencia" class="form-label"></label>
+                <input asp-for="Input.ContatoEmergencia" class="form-control" placeholder="Ex.: Maria Silva - (21) 99999-0000" />
+                <span asp-validation-for="Input.ContatoEmergencia" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Reservar</button>
+            <a asp-page="/Reservas" class="btn btn-secondary">Voltar</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

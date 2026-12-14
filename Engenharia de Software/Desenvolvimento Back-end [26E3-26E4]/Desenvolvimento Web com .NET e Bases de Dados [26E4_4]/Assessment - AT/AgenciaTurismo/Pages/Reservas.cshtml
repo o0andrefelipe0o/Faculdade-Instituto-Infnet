@@ -1,0 +1,55 @@
+﻿@page
+@model AgenciaTurismo.Pages.ReservasModel
+@{
+    ViewData["Title"] = "Reservas";
+}
+
+<h1>Reservas</h1>
+
+<p>
+    <a asp-page="/CreateReserva" class="btn btn-primary">Nova reserva</a>
+</p>
+
+@if (Model.Reservas.Count == 0)
+{
+    <p>Nenhuma reserva cadastrada.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Nº</th>
+                <th>Cliente</th>
+                <th>Pacote</th>
+                <th>Data da reserva</th>
+                <th>Início da viagem</th>
+                <th>Valor total</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var reserva in Model.Reservas)
+            {
+                <tr>
+                    <td>@reserva.Id</td>
+                    <td>
+                        @reserva.Cliente.Nome
+                        @if (reserva.Cliente.DeletedAt != null)
+                        {
+                            <span class="badge bg-secondary">excluído</span>
+                        }
+                    </td>
+                    <td>@reserva.PacoteTuristico.Titulo</td>
+                    <td>@reserva.DataReserva.ToString("dd/MM/yyyy")</td>
+                    <td>@reserva.PacoteTuristico.DataInicio.ToString("dd/MM/yyyy")</td>
+                    <td>@Model.CalcularValorTotal(reserva.PacoteTuristico.QuantidadeDias, reserva.PacoteTuristico.Preco).ToString("C")</td>
+                    <td>
+                        @* Exercício 7 - O id vai na rota: /ReservaDetails/{id} *@
+                        <a asp-page="/ReservaDetails" asp-route-id="@reserva.Id">Detalhes</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

@@ -1,0 +1,62 @@
+﻿@page
+@model AgenciaTurismo.Pages.SimularReservaModel
+@{
+    ViewData["Title"] = "Simular valor da reserva";
+}
+
+<h1>Simular valor da reserva</h1>
+<p>O valor total é calculado por um <code>Func&lt;int, decimal, decimal&gt;</code>: quantidade de dias &times; valor da diária.</p>
+
+<div class="row">
+    <div class="col-md-5">
+        <form method="post">
+            <input type="hidden" asp-for="Input.TituloPacote" />
+
+            @if (!string.IsNullOrWhiteSpace(Model.Input.TituloPacote))
+            {
+                <p>Pacote selecionado: <strong>@Model.Input.TituloPacote</strong></p>
+            }
+
+            <div class="mb-3">
+                <label asp-for="Input.QuantidadeDias" class="form-label"></label>
+                <input asp-for="Input.QuantidadeDias" class="form-control" />
+                <span asp-validation-for="Input.QuantidadeDias" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Input.Diaria" class="form-label"></label>
+                <input asp-for="Input.Diaria" class="form-control" placeholder="Ex.: 450,00" />
+                <span asp-validation-for="Input.Diaria" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Calcular valor total</button>
+        </form>
+
+        @if (Model.ValorTotal.HasValue)
+        {
+            <div class="alert alert-info mt-3">
+                <p class="mb-1">
+                    @Model.Input.QuantidadeDias dias &times; @Model.Input.Diaria!.Value.ToString("C") =
+                    <strong>@Model.ValorTotal.Value.ToString("C")</strong>
+                </p>
+                <p class="mb-0">Com 10% de desconto na diária: <strong>@Model.ValorTotalComDesconto!.Value.ToString("C")</strong></p>
+            </div>
+        }
+    </div>
+
+    <div class="col-md-7">
+        <h4>Preencher com um pacote</h4>
+        <div class="list-group">
+            @foreach (var pacote in Model.Pacotes)
+            {
+                <a asp-page="/SimularReserva" asp-route-pacoteId="@pacote.Id" class="list-group-item list-group-item-action">
+                    <strong>@pacote.Titulo</strong> &mdash; @pacote.QuantidadeDias dias, diária de @pacote.Preco.ToString("C")
+                </a>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
